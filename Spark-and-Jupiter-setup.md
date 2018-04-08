@@ -11,8 +11,9 @@ spark : spark-2.0.0
 
 ### step 3 : Download Apache Spark
 https://spark.apache.org/downloads.html
-Afrer downloading file unzip the file locally
-          $tar -zxvf spark-2.0.0-bin-hadoop2.7
+After downloading file unzip the file locally
+          
+$tar -zxvf spark-2.0.0-bin-hadoop2.7
 
 ### step 4 : Configure Spark and Jupyter environment variables
 vi ~/.bashrc
