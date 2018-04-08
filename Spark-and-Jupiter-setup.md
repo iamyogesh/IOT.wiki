@@ -3,15 +3,15 @@ version: python 2.7
 spark : spark-2.0.0
 
 ### step 1: Install Jupyter Notebook
-           pip install jupyter
+           $pip install jupyter
 
 ### step 2 :  Install Scala
-$sudo apt-get install scala
-$scala -version 
+          $sudo apt-get install scala
+          $scala -version 
 
 ### step 3 : Download Apache Spark
 https://spark.apache.org/downloads.html
-tar -zxvf spark-2.0.0-bin-hadoop2.7
+           tar -zxvf spark-2.0.0-bin-hadoop2.7
 
 ### step 4 : Configure Spark and Jupyter environment variables
 vi ~/.bashrc
@@ -28,7 +28,7 @@ export PYSPARK_PYTHON=python2.7
         pip install findspark
 
 ### step 6 :launch jupyter notebok
-$jupyter notebok
+          $jupyter notebok
 
 add these code in jupyter notbook
 import findspark
