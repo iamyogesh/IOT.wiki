@@ -1,19 +1,19 @@
-Setup Jupiter and spark environment
+# Setup Jupiter and spark environment
 version: python 2.7
 spark : spark-2.0.0
 
-step 1: Install Jupyter Notebook
+### step 1: Install Jupyter Notebook
 $pip install jupyter
 
-step 2 :  Install Scala
+### step 2 :  Install Scala
 $sudo apt-get install scala
 $scala -version 
 
-step 3 : Download Apache Spark
+### step 3 : Download Apache Spark
 https://spark.apache.org/downloads.html
 tar -zxvf spark-2.0.0-bin-hadoop2.7
 
-step 4 : Configure Spark and Jupyter environment variables
+### step 4 : Configure Spark and Jupyter environment variables
 vi ~/.bashrc
 
 PATH="$HOME/bin:$HOME/.local/bin:$PATH"
@@ -24,10 +24,10 @@ export PYSPARK_DRIVER_PYTHON="jupyter"
 export PYSPARK_DRIVER_PYTHON_OPTS="notebook"
 export PYSPARK_PYTHON=python2.7
 
-step 5 : sudo chmod 777 spark-2.0.0-bin-hadoop2.7
+### step 5 : sudo chmod 777 spark-2.0.0-bin-hadoop2.7
         pip install findspark
  Jupyter notebook
-step 6 :launch jupyter notebok
+### step 6 :launch jupyter notebok
 $jupyter notebok
 
 add these code in jupyter notbook
