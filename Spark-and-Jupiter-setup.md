@@ -3,7 +3,7 @@ version: python 2.7
 spark : spark-2.0.0
 
 ### step 1: Install Jupyter Notebook
-pip install jupyter
+           pip install jupyter
 
 ### step 2 :  Install Scala
 $sudo apt-get install scala
@@ -26,7 +26,7 @@ export PYSPARK_PYTHON=python2.7
 
 ### step 5 : sudo chmod 777 spark-2.0.0-bin-hadoop2.7
         pip install findspark
- Jupyter notebook
+
 ### step 6 :launch jupyter notebok
 $jupyter notebok
 
