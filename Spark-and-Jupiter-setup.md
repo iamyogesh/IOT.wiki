@@ -3,7 +3,7 @@ version: python 2.7
 spark : spark-2.0.0
 
 ### step 1: Install Jupyter Notebook
-$pip install jupyter
+pip install jupyter
 
 ### step 2 :  Install Scala
 $sudo apt-get install scala
